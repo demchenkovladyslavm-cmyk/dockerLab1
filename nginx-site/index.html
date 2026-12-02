@@ -1,16 +1,93 @@
+
 <!DOCTYPE html>
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Головна</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owl World — Світ сов</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Мій вебпроєкт</h1>
-    <p>Головна сторінка сайту, розгорнутого за допомогою Docker.</p>
+
+<header>
+    <a href="index.html" class="logo">OWL WORLD</a>
     <nav>
-        <a href="index.html">Головна</a>
-        <a href="about.html">Про проєкт</a>
-        <a href="contacts.html">Контакти</a>
+        <a href="index.html" class="active">Головна</a>
+        <a href="species.html">Види сов</a>
+        <a href="habitat.html">Середовище</a>
     </nav>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <span class="eyebrow">Таємниці нічного світу</span>
+            <h1>Відкрий для себе <span>світ сов</span></h1>
+            <p>
+                Мовчазні мисливці нічного неба, символи мудрості
+                та одні з найзагадковіших птахів нашої планети.
+                Познайомся ближче з дивовижним світом сов.
+            </p>
+            <a href="species.html" class="button">Дослідити види</a>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <span class="eyebrow">Знайомство</span>
+        <h2 class="section-title">Хто такі сови?</h2>
+        <p class="section-description">
+            Сови — хижі птахи, які пристосувалися до полювання
+            переважно в сутінках і вночі. Їхній гострий слух,
+            особливий зір та безшумний політ роблять їх
+            неперевершеними мисливцями.
+        </p>
+
+        <div class="cards">
+            <article class="card">
+                <img src="./images/images.jfif" alt="Сова">
+                <div class="card-content">
+                    <span class="tag">Особливість №1</span>
+                    <h3>Нічний зір</h3>
+                    <p>Великі очі допомагають совам ефективно орієнтуватися навіть за слабкого освітлення.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="./images/ears.jfif" alt="Дика природа">
+                <div class="card-content">
+                    <span class="tag">Особливість №2</span>
+                    <h3>Гострий слух</h3>
+                    <p>Асиметричне розташування вух у багатьох видів допомагає точно визначати джерело звуку.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="./images/flight.jfif" alt="Лісова природа">
+                <div class="card-content">
+                    <span class="tag">Особливість №3</span>
+                    <h3>Безшумний політ</h3>
+                    <p>Спеціальна будова пір'я зменшує шум під час польоту, дозволяючи непомітно наближатися до здобичі.</p>
+                </div>
+            </article>
+        </div>
+
+        <div class="feature">
+            <h2>Чи знали ви?</h2>
+            <p>
+                Сови можуть повертати голову приблизно на 270 градусів.
+                Це допомагає їм оглядати навколишній простір,
+                адже їхні очі майже нерухомі в очницях.
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div>© 2026 <span>OWL WORLD</span></div>
+    <div>Створено для лабораторної роботи з Docker</div>
+</footer>
+
 </body>
 </html>
